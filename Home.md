@@ -8,7 +8,7 @@ Welcome to the official PyNET Platform documentation.
 
 ## Pages
 
-- [PyNET SUpport Questions](https://github.com/rafa2403nunez-droid/PyNet/wiki/PyNETFAQs) — Frequently Asked Questions
+- [PyNET SUpport Questions](https://github.com/rafa2403nunez-droid/PyNet/wiki/PyNET-FAQs) — Frequently Asked Questions
 
 
 
