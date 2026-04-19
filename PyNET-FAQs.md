@@ -363,3 +363,12 @@ Report bugs or request features on GitHub Issues:
 - **PyNET Platform** — [github.com/rafa2403nunez-droid/PyNet/issues](https://github.com/rafa2403nunez-droid/PyNet/issues)
 - **PyNet Bridge (MCP)** — [github.com/rafa2403nunez-droid/PyNetBridge/issues](https://github.com/rafa2403nunez-droid/PyNetBridge/issues)
 - **PyNet Library** — [github.com/rafa2403nunez-droid/PyNetLibrary/issues](https://github.com/rafa2403nunez-droid/PyNetLibrary/issues)
+
+---
+
+© 2026 RAEN Digital Tools. Todos los derechos reservados.
+Obra inscrita en el Registro de la Propiedad Intelectual de la Comunidad de Madrid.
+
+<p align="center">
+  <img src="https://github.com/rafa2403nunez-droid/PyNet/blob/main/Assets/RAENDigitalTools.png" alt="RAEN Digital Tools" width="200">
+</p>
