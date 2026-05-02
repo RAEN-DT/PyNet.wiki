@@ -27,7 +27,7 @@ If you want to reduce repetitive work in Navisworks or Revit, PyNET is built for
 
 Yes. We have a dedicated video series to help you get up to speed. You can find the full list of tutorials here:
 
-[**Navisworks PyNet Guide - YouTube Playlist**](https://www.youtube.com/playlist?list=PLW_S6-V3F8hI1mS9I-0_Xsh8v9u7S_T-y)
+[**Navisworks PyNet Guide - YouTube Playlist**](https://www.youtube.com/playlist?list=PL59ok2V7nVIqk7RjGaaZK6xw5RCv03PCb)
 
 ---
 
@@ -35,7 +35,7 @@ Yes. We have a dedicated video series to help you get up to speed. You can find 
 
 Currently supported:
 
-- **Autodesk Navisworks Manage**
+- **Autodesk Navisworks Manage from 2024 to 2027**
 
 Coming soon:
 
@@ -122,6 +122,12 @@ Any MCP-compatible client that supports the `stdio` transport should work.
 | **Claude Code** | VS Code extension | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code) |
 | **Cline** | VS Code extension | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev) |
 | **Roo Code** | VS Code extension | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline) |
+
+Here you can find some tutorials of how to integrates AI with PyNWET:
+
+| Tutorial | Description | Video |
+| :--- | :--- | :--- |
+| **PyNET and Codex Integration** | How to configure PyNet bridge with Codex and query into Navisworks. | [🎬 Watch here](https://youtu.be/HdmbCO_pTN0)  |
 
 > **Note:** Claude Code, Cline, and Roo Code require [Visual Studio Code](https://code.visualstudio.com/) and [Git](https://git-scm.com/downloads) to be installed first.
 
