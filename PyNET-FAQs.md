@@ -35,11 +35,11 @@ Yes. We have a dedicated video series to help you get up to speed. You can find 
 
 Currently supported:
 
+- **Autodesk Revit from 2025 to 2027**
 - **Autodesk Navisworks Manage from 2024 to 2027**
 
 Coming soon:
 
-- **Autodesk Revit**  
 - **Autodesk AutoCAD / Civil 3D**  
 
 You can start automating today in Navisworks and expand as new integrations are released.
