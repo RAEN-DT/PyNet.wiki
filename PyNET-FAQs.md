@@ -27,7 +27,7 @@ If you want to reduce repetitive work in Navisworks or Revit, PyNET is built for
 
 Yes. We have a dedicated video series to help you get up to speed. You can find the full list of tutorials here:
 
-[**Navisworks PyNet Guide - YouTube Playlist**](https://www.youtube.com/playlist?list=PL59ok2V7nVIqk7RjGaaZK6xw5RCv03PCb)
+[**PyNET for Autodesk Tools - YouTube Playlist**](https://www.youtube.com/playlist?list=PL59ok2V7nVIqk7RjGaaZK6xw5RCv03PCb)
 
 ---
 
@@ -366,9 +366,9 @@ Purchase and manage your license here:
 
 Report bugs or request features on GitHub Issues:
 
-- **PyNET Platform** — [github.com/rafa2403nunez-droid/PyNet/issues](https://github.com/rafa2403nunez-droid/PyNet/issues)
-- **PyNet Bridge (MCP)** — [github.com/rafa2403nunez-droid/PyNetBridge/issues](https://github.com/rafa2403nunez-droid/PyNetBridge/issues)
-- **PyNet Library** — [github.com/rafa2403nunez-droid/PyNetLibrary/issues](https://github.com/rafa2403nunez-droid/PyNetLibrary/issues)
+- **PyNET Platform** — [PyNet/issues](https://github.com/rafa2403nunez-droid/PyNet/issues)
+- **PyNet Bridge (MCP)** — [PyNetBridge/issues](https://github.com/rafa2403nunez-droid/PyNetBridge/issues)
+- **PyNet Library** — [PyNetLibrary/issues](https://github.com/rafa2403nunez-droid/PyNetLibrary/issues)
 
 ---
 
