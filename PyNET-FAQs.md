@@ -48,7 +48,7 @@ You can start automating today in Navisworks and expand as new integrations are 
 
 ## What is PyNet Library?
 
-[PyNet Library](https://github.com/rafa2403nunez-droid/PyNetLibrary) is a reference repository containing Python-style API stubs and example scripts for Autodesk Navisworks.
+[PyNet Library](https://github.com/RAEN-DT/PyNetLibrary) is a reference repository containing Python-style API stubs and example scripts for Autodesk Navisworks.
 
 It provides AI models (and developers) with the context they need to generate accurate automation scripts, including type hints, method signatures, boilerplate templates, and working examples organized by use case.
 
@@ -56,7 +56,7 @@ It provides AI models (and developers) with the context they need to generate ac
 
 ## What is PyNet Bridge?
 
-[PyNet Bridge](https://github.com/rafa2403nunez-droid/PyNetBridge) is the MCP (Model Context Protocol) server that connects AI models to PyNET Platform.
+[PyNet Bridge](https://github.com/RAEN-DT/PyNetBridge) is the MCP (Model Context Protocol) server that connects AI models to PyNET Platform.
 
 It acts as the communication layer between your AI client and the Autodesk application, handling:
 
@@ -71,20 +71,20 @@ It acts as the communication layer between your AI client and the Autodesk appli
 
 **Before you start**, make sure you have:
 
-1. **Python 3.10+** installed (up to 3.13 — see [What version of Python do I need?](#what-version-of-python-do-i-need)) — [python.org](https://www.python.org/downloads/)  
+1. **Python 3.10+** installed (see [What version of Python do I need?](#what-version-of-python-do-i-need)) — [python.org](https://www.python.org/downloads/)  
 2. **Git** installed — required for VS Code extensions (Claude Code, Cline, Roo Code) → [git-scm.com](https://git-scm.com/downloads)  
 3. **At least one AI client** installed — the installer only configures clients it finds on your system, so install your preferred client first (Claude Desktop, VS Code with Claude Code/Cline/Roo Code)
 
 Then open PowerShell and run:
 ```powershell
-irm https://raw.githubusercontent.com/rafa2403nunez-droid/PyNetBridge/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/RAEN-DT/PyNetBridge/main/install.ps1 | iex
 ```
 
 The installer will automatically install the MCP server and configure all detected AI clients.
 
 **Tip:** Restart your AI client(s) after installation.
 
-For manual installation, see the [PyNet Bridge README](https://github.com/rafa2403nunez-droid/PyNetBridge#-option-b--manual-installation).
+For manual installation, see the [PyNet Bridge README](https://github.com/RAEN-DT/PyNetBridge#-option-b--manual-installation).
 
 ---
 
@@ -103,7 +103,7 @@ You can also use PyNET Platform without AI as a standalone Python scripting engi
 
 ## Which AI clients are compatible?
 
-The [PyNet Bridge (MCP)](https://github.com/rafa2403nunez-droid/PyNetBridge) server supports:
+The [PyNet Bridge (MCP)](https://github.com/RAEN-DT/PyNetBridge) server supports:
 
 - **Claude Desktop** (standard and Microsoft Store)  
 - **Claude Code** (VS Code extension / CLI)  
@@ -252,7 +252,7 @@ Install it from:
 
 - [python.org](https://www.python.org/downloads/)
 
-> ⚠️ **Python 3.14 is not yet supported.** The `pythonnet` runtime currently supports Python 3.7 through 3.13. If you encounter a `System.NotSupportedException` mentioning an unsupported ABI version, install Python 3.12 or 3.13 and configure PyNet to use it.  
+> ✅ **Python 3.14 is supported.**  
 
 ---
 
@@ -265,7 +265,7 @@ PyNET Platform works out of the box with standard Python, but you can install a 
 Install the recommended libraries with:
 
 ```powershell
-irm https://raw.githubusercontent.com/rafa2403nunez-droid/PyNetBridge/main/install-libraries.ps1 | iex
+irm https://raw.githubusercontent.com/RAEN-DT/PyNetBridge/main/install-libraries.ps1 | iex
 ```
 
 This installs:
@@ -286,7 +286,7 @@ Standard library modules (such as `json`, `sys`, `re`, etc.) are already include
 ### Prerequisites
 
 - PyNET Platform plugin installed in Navisworks or Revit  
-- Python 3.10 to 3.13 → [python.org](https://www.python.org/downloads/) (Python 3.14 is not yet supported)  
+- Python 3.10 or higher → [python.org](https://www.python.org/downloads/) (Python 3.14 is supported)  
 - Git → [git-scm.com](https://git-scm.com/downloads) (required for VS Code extensions)  
 - (Recommended) uv → https://docs.astral.sh/uv  
 - For Cline / Roo Code: Visual Studio Code → https://code.visualstudio.com/  
@@ -313,7 +313,7 @@ PyNET Platform includes a full embedded Python.NET engine. You can:
 - Create UI buttons linked to your scripts  
 - Build complete automation workflows  
 
-See the [PyNet Library](https://github.com/rafa2403nunez-droid/PyNetLibrary) for reference scripts.
+See the [PyNet Library](https://github.com/RAEN-DT/PyNetLibrary) for reference scripts.
 
 ---
 
@@ -327,7 +327,7 @@ Keep in mind that **the user has total control** over where these files are stor
 
 ## How do I give AI context about the Autodesk API?
 
-The [PyNet Library](https://github.com/rafa2403nunez-droid/PyNetLibrary) provides all the context AI models need to generate accurate scripts.
+The [PyNet Library](https://github.com/RAEN-DT/PyNetLibrary) provides all the context AI models need to generate accurate scripts.
 
 It includes API stubs, example scripts, and boilerplate templates.
 
@@ -337,7 +337,7 @@ Add the repository as context in your AI client. The included `CLAUDE.md` file p
 
 ## How does the security validation work?
 
-The [PyNet Bridge (MCP)](https://github.com/rafa2403nunez-droid/PyNetBridge) includes a built-in static analyzer that validates every AI-generated script before execution.
+The [PyNet Bridge (MCP)](https://github.com/RAEN-DT/PyNetBridge) includes a built-in static analyzer that validates every AI-generated script before execution.
 
 Scripts that violate the rules are rejected immediately.
 
@@ -349,7 +349,7 @@ Validation includes:
 - **Blocked calls** (`eval`, `exec`, `__import__`)  
 - **Blocked attributes** (`__builtins__`, `__globals__`, etc.)  
 
-See the full rules in the [PyNet Bridge README](https://github.com/rafa2403nunez-droid/PyNetBridge#-safe-ai-execution).
+See the full rules in the [PyNet Bridge README](https://github.com/RAEN-DT/PyNetBridge#-safe-ai-execution).
 
 ---
 
@@ -366,15 +366,14 @@ Purchase and manage your license here:
 
 Report bugs or request features on GitHub Issues:
 
-- **PyNET Platform** — [PyNet/issues](https://github.com/rafa2403nunez-droid/PyNet/issues)
-- **PyNet Bridge (MCP)** — [PyNetBridge/issues](https://github.com/rafa2403nunez-droid/PyNetBridge/issues)
-- **PyNet Library** — [PyNetLibrary/issues](https://github.com/rafa2403nunez-droid/PyNetLibrary/issues)
+- **PyNET Platform** — [PyNet/issues](https://github.com/RAEN-DT/PyNet/issues)
+- **PyNet Bridge (MCP)** — [PyNetBridge/issues](https://github.com/RAEN-DT/PyNetBridge/issues)
+- **PyNet Library** — [PyNetLibrary/issues](https://github.com/RAEN-DT/PyNetLibrary/issues)
 
 ---
 
-© 2026 RAEN Digital Tools. Todos los derechos reservados.
-Obra inscrita en el Registro de la Propiedad Intelectual de la Comunidad de Madrid.
-
 <p align="center">
-  <img src="https://github.com/rafa2403nunez-droid/PyNet/blob/main/Assets/RAENDigitalTools.png" alt="RAEN Digital Tools" width="200">
+  <img src="https://raw.githubusercontent.com/RAEN-DT/PyNet/main/Assets/RAENDigitalTools.png" alt="RAEN Digital Tools" width="180"><br/><br/>
+  <sub>© 2026 RAEN Digital Tools · Todos los derechos reservados.<br/>
+  Obra inscrita en el Registro de la Propiedad Intelectual de la Comunidad de Madrid.</sub>
 </p>
